@@ -1,2 +1,4 @@
 *.xpi
 web-ext-artifacts/
+.amo-upload-uuid
+.wrangler/
