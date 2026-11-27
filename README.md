@@ -6,7 +6,7 @@ Deleted photos go to the Bin, so you can restore them for 60 days.
 
 ## Install
 
-From addons.mozilla.org: _link coming soon_
+From addons.mozilla.org: https://addons.mozilla.org/firefox/addon/photos-quick-delete/ (in review)
 
 ## Use
 
