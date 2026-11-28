@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "Photos Quick Delete",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Delete the current Google Photos photo with one key, no confirm.",
   "homepage_url": "https://gphoto-quick-delete.kitilabs.com",
   "icons": { "128": "icon.svg" },
